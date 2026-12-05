@@ -71,7 +71,7 @@ Known limitations
 Who wrote which module
 
 api.py: Written by Carter. It contains the API calls to Open-Meteo and Nager.Date.
-main.py: Written by Eric + support from AI tools. It contains the user input, the main logic for finding slots, and the output formatting.
+main.py: Written by Eric + support from AI tools (no contribution from third member, so his stuff was done with AI). It contains the user input, the main logic for finding slots, and the output formatting.
 README.md: Written by the remaining active team members with support from AI tools.
 
 Files in this project
